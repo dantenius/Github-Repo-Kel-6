@@ -8,7 +8,7 @@ def validate_baggage(baggage_weight, baggage_type, passenger_class, flight_type,
     if baggage_type == "checked" and passenger_class == "economy" and baggage_weight > 30:
         return False
 
-    # Fitur Baru Orang 4: Validasi bagasi checked untuk kelas bisnis (max 40 kg)
+     # Aturan bisnis: Kelas bisnis mendapatkan tambahan jatah bagasi sebesar 10 kg
     limit_bagasi = 30
     if passenger_class == "business":
         limit_bagasi += 10
