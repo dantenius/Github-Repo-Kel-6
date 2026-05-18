@@ -7,7 +7,7 @@ def validate_baggage(baggage_weight, baggage_type, passenger_class, flight_type,
     if flight_type == "international" and not passport_valid:
         return False
         
-    # Economy checked baggage max 30kg
+    # Business rule: economy checked baggage max 30kg
     if baggage_type == "checked" and passenger_class == "economy" and baggage_weight > 30:
         return False
 
